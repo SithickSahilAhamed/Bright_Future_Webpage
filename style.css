@@ -1,0 +1,228 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: hsl(36, 100%, 99%);
+    color: hsl(236, 13%, 42%);
+    padding: 20px;
+    line-height: 1.6;
+}
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.logo img {
+    height: 40px;
+}
+
+nav {
+    display: flex;
+    gap: 40px;
+}
+
+nav a {
+    text-decoration: none;
+    color: hsl(236, 13%, 42%);
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: hsl(5, 85%, 63%);
+}
+
+
+.main-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+
+.hero-sections {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    margin-bottom: 30px;
+}
+
+.hero-text {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.hero-text h1 {
+    font-size: 56px;
+    font-weight: 800;
+    color: hsl(240, 100%, 5%);
+    line-height: 1;
+}
+
+.hero-description {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.hero-description p {
+    font-size: 15px;
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+.read-more-btn {
+    background-color: hsl(5, 85%, 63%);
+    color: hsl(36, 100%, 99%);
+    border: none;
+    padding: 15px 35px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    align-self: flex-start;
+}
+
+.read-more-btn:hover {
+    background-color: hsl(240, 100%, 5%);
+}
+
+
+.new-section {
+    background-color: hsl(240, 100%, 5%);
+    padding: 30px;
+    color: hsl(233, 8%, 79%);
+}
+
+.new-section h2 {
+    color: hsl(35, 77%, 62%);
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.new-sections {
+    padding: 20px 0;
+}
+
+.new-sections h3 {
+    color: hsl(36, 100%, 99%);
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.new-sections h3:hover {
+    color: hsl(35, 77%, 62%);
+}
+
+.new-sections p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.new-section hr {
+    border: none;
+    border-top: 1px solid hsl(236, 13%, 42%);
+    margin: 10px 0;
+}
+
+.bottom-sections {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.numbered-sections {
+    display: flex;
+    gap: 20px;
+}
+
+.numbered-sections img {
+    width: 100px;
+    height: 130px;
+    object-fit: cover;
+}
+
+.article-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.number {
+    font-size: 32px;
+    font-weight: 700;
+    color: hsl(233, 8%, 79%);
+}
+
+.numbered-sections h3 {
+    font-size: 18px;
+    font-weight: 800;
+    color: hsl(240, 100%, 5%);
+    margin: 10px 0;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.numbered-sections h3:hover {
+    color: hsl(5, 85%, 63%);
+}
+
+.numbered-sections p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+@media (max-width: 768px) {
+    .main-content {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-text {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-text h1 {
+        font-size: 40px;
+    }
+
+    .bottom-articles {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        gap: 20px;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
